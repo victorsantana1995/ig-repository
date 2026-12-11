@@ -12,3 +12,6 @@ Ao terminar o pedido, procure o que sobrou do mesmo assunto e que cabe em "Faça
 - Aponte só P0 e P1: o que quebra o uso normal, perde ou expõe dado, abre falha de segurança, gasta dinheiro ou envia algo errado. Não aponte P2 ou menor (caso raro, estilo, redação, sugestão).
 - Em PR só de Markdown, procure apenas contradição com regra vigente e link quebrado.
 - Não repita achado já respondido no PR.
+
+## Design (Victor, 11/12/2026)
+Todo trabalho visual (página, tela, peça, e-mail HTML, relatório, deck) lê o `DESIGN.md` da raiz antes de começar. É o padrão de design da Pareto Plus em todos os repositórios, IAs e no time. Fonte única: `skynet-nucleo/conhecimento/modelos/DESIGN-pareto-plus.md`. Material de cliente usa o `DESIGN.md` do cliente. Confira a peça a 390 e 1440 px antes de entregar.
