@@ -2,6 +2,9 @@
 
 Regras gerais da Skynet: AGENTS.md da raiz do repositório skynet-nucleo.
 
+## Antes de abrir PR (padrão Skynet)
+Siga o [procedimento do núcleo](https://github.com/victorsantana1995/skynet-nucleo/blob/main/runtime/codex/REVISAO-INDEPENDENTE.md). Um assunto por PR (acima de ~400 linhas, dividir). Corpo do PR em português: começa com `Origem: ordem do Victor | iniciativa | conserto | rotina`, depois Resumo, Evidência, Não quebra, Impacto da mescla.
+
 ## Proatividade (regra geral de trabalho, vale em todos os repositórios; Victor, 10/11/2026)
 Ao terminar o pedido, procure o que sobrou do mesmo assunto e que cabe em "Faça e conte depois" (conserto, teste, PR, atualizar cópia, conferir no ar) e faça antes de responder. Pergunta sobre fato: cheque e responda; nunca "quer que eu confira?" para leitura. Feche dizendo o que fez e o que falta (qual, por quê, quem destrava). Não pare com item aberto que você mesmo pode fechar.
 
