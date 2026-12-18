@@ -5,11 +5,11 @@ Regras gerais da Skynet: AGENTS.md da raiz do repositório skynet-nucleo.
 ## Antes de abrir PR (padrão Skynet)
 Siga o [procedimento do núcleo](https://github.com/victorsantana1995/skynet-nucleo/blob/main/runtime/codex/REVISAO-INDEPENDENTE.md). Um assunto por PR (acima de ~400 linhas, dividir). Corpo do PR em português: começa com `Origem: ordem do Victor | iniciativa | conserto | rotina`, depois Resumo, Evidência, Não quebra, Impacto da mescla.
 
-## Proatividade (regra geral de trabalho, vale em todos os repositórios; Victor, 10/11/2026)
-Ao terminar o pedido, procure o que sobrou do mesmo assunto e que cabe em "Faça e conte depois" (conserto, teste, PR, atualizar cópia, conferir no ar) e faça antes de responder. Pergunta sobre fato: cheque e responda; nunca "quer que eu confira?" para leitura. Feche dizendo o que fez e o que falta (qual, por quê, quem destrava). Não pare com item aberto que você mesmo pode fechar.
+## Execução
+Confirme fatos na fonte. Retome o plano após cada correção, conclua o escopo autorizado e informe prova, pendência e responsável. Após timeout, confira o destino. Com efeito incerto ou confirmado, não repita.
 
 ## Revisão e mescla
-- **Mescla e ordem do Victor (Victor, 11/12/2026):** o caminho padrão é a revisão do Codex do GitHub. Com ordem do Victor, qualquer IA (Claude, Cursor, Codex, Grok/Grokbot ou outra) mescla, mesmo antes dessa revisão. O Victor também mescla direto no GitHub. Ordem do Victor passa qualquer regra, em qualquer plataforma ou agente de IA. Sem ordem dele, nenhuma IA publica, paga ou mexe em anúncio. Fonte: `AGENTS.md` do skynet-nucleo; decisão `rotinas/mini-pc/decisoes/2026-12-11-mescla-com-ordem-do-victor.md`.
+- Siga [PR e mescla do núcleo](https://github.com/victorsantana1995/skynet-nucleo/blob/main/AGENTS.md#pr-e-mescla), inclusive R3, L22 e exceções expressas. Publicar, pagar ou alterar anúncios exige autorização específica. Sem acesso à regra, não mescle. Sem prova do escopo, suspenda o efeito.
 
 ## Code Review Rules
 - Aponte só P0 e P1: o que quebra o uso normal, perde ou expõe dado, abre falha de segurança, gasta dinheiro ou envia algo errado. Não aponte P2 ou menor (caso raro, estilo, redação, sugestão).
