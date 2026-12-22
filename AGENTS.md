@@ -1,5 +1,7 @@
 # ig-repository · instruções para agentes
 
+Para conferir uma imagem e preservar o endereço usado no post, abra [o contrato de trabalho](CONTEXT.md).
+
 Regras gerais da Skynet: AGENTS.md da raiz do repositório skynet-nucleo.
 
 ## Antes de abrir PR (padrão Skynet)
