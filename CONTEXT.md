@@ -10,7 +10,7 @@ Biblioteca de arquivos. O contrato reúne as duas etapas na raiz para manter os 
 
 ## Process
 
-1. Confira o arquivo no Git com `git ls-tree HEAD -- CAMINHO`. Preserve nome, pasta, extensão e maiúsculas. Pare se o caminho não for único ou se a imagem não for pública.
+1. Confira o arquivo no Git com `git ls-tree REVISAO_DE_ORIGEM -- CAMINHO`, substituindo os dois argumentos pela revisão aprovada e pelo caminho relativo à raiz. Preserve nome, pasta, extensão e maiúsculas. Pare se o caminho não for único ou se a imagem não for pública.
 2. Compare a imagem da revisão com a usada pelo post. Para uma edição, verifique também a apresentação a 390 e 1440 px. Não substitua o arquivo referenciado.
 
 ## Outputs
