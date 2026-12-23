@@ -15,7 +15,7 @@ Biblioteca de arquivos. O contrato reúne as duas etapas na raiz para manter os 
 
 ## Outputs
 
-Registre a revisão, o caminho, o identificador do arquivo e a conferência do endereço no registro da entrega. Mantenha as imagens separadas das instruções.
+Registre a revisão, o caminho, o identificador do arquivo e a conferência do endereço na descrição do PR que adicionou ou alterou a imagem. Aprovação e dados internos ficam fora deste repositório público. Mantenha as imagens separadas das instruções.
 
 ## Check
 
@@ -23,4 +23,4 @@ O editor confere que o endereço abre a imagem correta. Pare se o arquivo faltar
 
 ## Retomada
 
-Este acervo é público. Não inclua informações internas, dados pessoais ou material sem autorização. Preserve os endereços existentes. Registre a revisão, a última etapa comprovada, a evidência e a próxima ação com responsável. Retome na primeira pendência.
+Este acervo é público. Não inclua informações internas, dados pessoais ou material sem autorização. Preserve os endereços existentes. Quem usa são os posts do Instagram, pelo endereço público do arquivo em `raw.githubusercontent.com`. Mover, renomear ou apagar quebra o endereço que usa o nome do ramo; prefira o endereço com o SHA do commit. Para voltar uma mudança, reverta o commit por PR e mantenha as imagens já usadas. Peça em andamento: ver o PR aberto, se houver. Em 22/12/2026 não havia PR de imagem aberto. Sem aprovação verificável da peça, pare.
