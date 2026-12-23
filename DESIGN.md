@@ -100,7 +100,7 @@ components:
 
 # Pareto Plus v3 · DESIGN.md
 
-> Cópia do padrão de design da Pareto Plus. Fonte única: `skynet-nucleo/conhecimento/modelos/DESIGN-pareto-plus.md` (Victor, 11/12/2026). Divergiu: vale a fonte única.
+> Cópia do padrão de design da Pareto Plus. A fonte única fica no repositório principal (Victor, 11/12/2026). Divergiu: vale a fonte única.
 
 Formato do repositório [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (MIT), preenchido com a identidade v3 da Pareto Plus (vigente desde 10/11/2026, regra 049). Fonte dos valores: kit "Pareto Plus - Kit dos escritórios" (`Pareto Plus - Tokens.css`, manual do licenciado, travas T1 a T16). Todo trabalho visual da Pareto Plus lê este arquivo antes de começar. Material de cliente usa o `DESIGN.md` do cliente (modelo `DESIGN-cliente.md`), nunca este.
 
@@ -187,9 +187,9 @@ Siga o DESIGN.md da Pareto Plus v3 (este arquivo). Só as sete cores. Plus Jakar
 Ordem de montagem: fundo → destaque certo para o fundo → logo pela regra do fundo → uma forma → conteúdo real → revisão (`regua-visual-pareto-plus`).
 
 ## Arquivos oficiais e modelos
-- Kit, tokens, logos, formas e fontes: pasta "Pareto Plus - Kit dos escritórios" do Drive (cópia local em `pareto-plus/marca/`, fora do git).
-- Modelos HTML: `runtime/claude/global/skills/documento-pareto/modelos/` (slides e documento de rolagem).
-- Ficha de cliente: `conhecimento/modelos/DESIGN-cliente.md`.
+- Kit, tokens, logos, formas e fontes: pasta "Pareto Plus - Kit dos escritórios" do Drive.
+- Modelos HTML (slides e documento de rolagem): repositório principal.
+- Ficha de cliente (`DESIGN-cliente.md`): repositório principal.
 
 ## Lacunas conhecidas
 - Cores de estado do app não vêm do kit (decisão pendente do Victor).
